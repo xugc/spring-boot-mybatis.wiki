@@ -5,3 +5,4 @@ spring-boot-mybatis主要完成了一下工作：
 3、整合了spring boot profile
 4、添加了启动脚本，可以直接运行（注意需要修改application-@profileActive@.properties中的server.address）
 5、包含一个echarts插件的一个使用实例，地址为(${your server address}/user/welcome)
+6、独立启动web应用，内嵌tomcat
